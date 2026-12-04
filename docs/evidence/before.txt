@@ -1,0 +1,29 @@
+$ python -m pytest -v   (baseline, commit 6d95c2b)
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /home/claude/smart-campus-room-checker
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 8 items
+
+tests/test_checker.py::test_ac1_past_start_rejected PASSED               [ 12%]
+tests/test_checker.py::test_ac2_zero_duration_rejected PASSED            [ 25%]
+tests/test_checker.py::test_ac2_120_minutes_allowed PASSED               [ 37%]
+tests/test_checker.py::test_ac2_121_minutes_rejected PASSED              [ 50%]
+tests/test_checker.py::test_ac3_overlap_unavailable PASSED               [ 62%]
+tests/test_checker.py::test_ac3_adjacent_intervals_available PASSED      [ 75%]
+tests/test_checker.py::test_ac4_blocked_room_unavailable PASSED          [ 87%]
+tests/test_checker.py::test_ac5_bookings_unchanged PASSED                [100%]
+
+============================== 8 passed in 0.01s ===============================
+
+$ PYTHONPATH=src python -m smart_campus.cli A101 2026-12-01T15:00 0
+Duration must be greater than 0 minutes.
+exit=1
+$ PYTHONPATH=src python -m smart_campus.cli A101 2026-12-01T15:00 120
+Room A101 is available from 15:00 to 17:00.
+exit=0
+$ PYTHONPATH=src python -m smart_campus.cli A101 2026-12-01T15:00 121
+Invalid duration.
+exit=1

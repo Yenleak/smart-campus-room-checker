@@ -36,7 +36,11 @@ def validate_request(start: datetime, duration_minutes: int, now: datetime) -> s
     if duration_minutes <= 0:
         return "Duration must be greater than 0 minutes."
     if duration_minutes > MAX_DURATION_MINUTES:
-        return "Invalid duration."
+        return (
+            f"Duration of {duration_minutes} minutes is too long. "
+            f"Bookings can be at most {MAX_DURATION_MINUTES} minutes (2 hours); "
+            f"please choose a shorter duration."
+        )
     return None
 
 
