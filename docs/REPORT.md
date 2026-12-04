@@ -1,7 +1,7 @@
 # AI-Driven Software Engineering — Practice #13 (Team Workflow and Collaboration)
 
-**Email subject:** `AI-Driven Software Engineering Practice #14, <Full Name>, <Student ID>`
-**To:** b.azimkhanov@kbtu.kz **Class time / day:** ______
+**Email subject:** `AI-Driven Software Engineering Practice #14, <Sailaukhan Yenglik>, <24B031989>`
+ **Class time / day:** _Friday 14:00-17:00___
 
 ## 1. Team (min 2, max 5 — recommended 2–3, rotate roles)
 | Member | ID | Role (contribution) | Links (PRs / commits / reviews) |
