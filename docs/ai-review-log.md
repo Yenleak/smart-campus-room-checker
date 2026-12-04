@@ -2,8 +2,65 @@
 
 **Run by:** Saken Meiirzhan (24B031991)
 
-**Tool:** Claude (Anthropic), model Claude Opus 5.5 (`claude-opus-5-5`), claude.ai — used read-only on the PR diff
-(`git diff main...fix/duration-feedback`). No code was changed by the reviewer roles.
+This review was conducted in **read-only mode**. The changes are limited to improving the validation message when a booking duration exceeds 120 minutes.
+
+## **1. Security Reviewer**
+
+PASS — No findings
+
+| File / line                         | Severity | Evidence                                                                                                                                                                 |
+| ----------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `src/smart_campus/checker.py:39–43` | Info     | The message is constructed using `duration_minutes` and `MAX_DURATION_MINUTES`. No changes affect authentication, authorization, access control, or security boundaries. |
+
+**Conclusion:** No security vulnerabilities introduced by this diff.
+
+## **2. Performance Reviewer**
+
+PASS — No findings
+
+| File / line                         | Severity | Evidence                                                                                                                                                                       |
+| ----------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `src/smart_campus/checker.py:39–43` | Info     | String formatting occurs only when the duration exceeds the limit. The implementation uses simple f-strings without additional loops, database queries, or network operations. |
+
+**Conclusion:** No meaningful performance impact.
+
+## **3. Test Reviewer**
+
+PASS — No findings
+
+| File / line                   | Severity | Evidence                                                                                                                                         |
+| ----------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `tests/test_checker.py:31–35` | Info     | Verifies that a 121-minute booking is rejected and that the error message includes both the requested duration and the maximum allowed duration. |
+| `tests/test_checker.py:37–39` | Info     | Verifies that the expected validation message is returned for different rooms (`C303` and `A101`) when the duration is 121 minutes.              |
+
+**Conclusion:** The new tests cover message clarity and verify that duration validation works independently of room selection.
+
+## **Final Summary**
+
+**Security**
+
+PASS
+
+**Performance**
+
+PASS
+
+**Test**
+
+PASS
+
+**Findings by severity**
+
+- High: 0
+- Medium: 0
+- Low: 0
+- Info: 3 observations
+
+**Recommendation: APPROVE**
+
+The diff appears safe, focused, and consistent with the stated requirement. The new tests adequately verify the improved validation message for booking durations exceeding 120 minutes.
+
+**Scope limitation:** This review is based exclusively on the supplied diff. No tests were executed, and the rest of the repository was not inspected.
 **Prompt used:** "Review this diff read-only as three reviewers: security, performance, tests. For each finding give
 file:line, severity (high/medium/low/info) and evidence. Do not suggest changes outside the issue scope."
 
