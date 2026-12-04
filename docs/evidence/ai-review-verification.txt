@@ -1,0 +1,12 @@
+$ cli A101 2026-12-01T15:00 1000000000
+Duration of 1000000000 minutes is too long. Bookings can be at most 120 minutes (2 hours); please choose a shorter duration.
+exit=1
+$ cli A101 2026-12-01T15:00 -5
+Duration must be greater than 0 minutes.
+exit=1
+$ cli A101 2026-12-01T15:00 121.5
+Invalid input: use YYYY-MM-DDTHH:MM for time and a whole number of minutes.
+exit=2
+$ cli A101 2026-12-01T15:00 '121; rm -rf /'
+Invalid input: use YYYY-MM-DDTHH:MM for time and a whole number of minutes.
+exit=2
