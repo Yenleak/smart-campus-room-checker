@@ -1,7 +1,7 @@
 # AI-Driven Software Engineering — Practice #13 (Team Workflow and Collaboration)
 
 **Email subject:** `AI-Driven Software Engineering Practice #14, `
-**To:** kibo.kz.contact.01@gmail.com **Class time / day:** __Friday 14:00-17:00____
+**To:** kibo.kz.contact.01@gmail.com **Class time / day:** __Friday 14:00-17:00___
 
 ## 1. Team (min 2, max 5 — recommended 2–3, rotate roles)
 | Member | ID | Role (contribution) | Links (PRs / commits / reviews) |
