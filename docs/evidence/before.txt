@@ -1,4 +1,4 @@
-$ python -m pytest -v   (baseline, commit 6d95c2b)
+$ python -m pytest -v   (baseline, baseline commit on main)
 ============================= test session starts ==============================
 platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
 rootdir: /home/claude/smart-campus-room-checker

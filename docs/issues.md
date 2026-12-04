@@ -2,7 +2,7 @@
 
 ---
 ## Issue #1 — Improve feedback for invalid duration > 120 minutes
-**Labels:** `bug`, `ux`, `validation` **Owner:** Student A (author) **Status:** To do → In progress → Done
+**Labels:** `bug`, `ux`, `validation` **Owner:** Sailaukhan Yenglik (author) **Status:** To do → In progress → Done
 
 **Current behavior**
 Requesting room A101 at 2026-12-01 15:00 for 121 minutes prints `Invalid duration.`
@@ -27,7 +27,7 @@ The request is still rejected (AC2), but the message names the requested duratio
 
 ---
 ## Issue #2 — Add regression test for a 121-minute request
-**Labels:** `test`, `regression` **Owner:** Student B (reviewer/tester) **Status:** To do → Done
+**Labels:** `test`, `regression` **Owner:** Kenesov Miras (reviewer/tester) **Status:** To do → Done
 
 **Problem:** No test checks the *wording* of the >120 feedback, so it could silently regress.
 

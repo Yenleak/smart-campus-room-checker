@@ -1,5 +1,7 @@
 # AI-agent review log (Task #07) — simulated, read-only
 
+**Run by:** Saken Meiirzhan (24B031991)
+
 **Tool:** Claude (Anthropic), model Claude Opus 5.5 (`claude-opus-5-5`), claude.ai — used read-only on the PR diff
 (`git diff main...fix/duration-feedback`). No code was changed by the reviewer roles.
 **Prompt used:** "Review this diff read-only as three reviewers: security, performance, tests. For each finding give

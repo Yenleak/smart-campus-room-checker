@@ -6,9 +6,9 @@
 ## 1. Team (min 2, max 5 — recommended 2–3, rotate roles)
 | Member | ID | Role (contribution) | Links (PRs / commits / reviews) |
 |---|---|---|---|
-| Student A | | Author: repo setup, Issue #1, fix branch, PR | |
-| Student B | | Reviewer/tester: Issue #2, human review, test table | |
-| Student C (optional) | | AI-review lead + background-agent plan | |
+| Sailaukhan Yenglik | 24B031989 | Author: repo setup, README/.gitignore, Issue #1, fix branch, commits, PR, merge | |
+| Kenesov Miras | 24B031843 | Reviewer/tester: Issue #2, human code review on GitHub, test table, screenshots | |
+| Saken Meiirzhan | 24B031991 | AI-review lead (security/performance/tests), background-agent safeguards plan, final report | |
 
 ## 2. AI tool
 Claude (Anthropic), model Claude Opus 5.5 (`claude-opus-5-5`), claude.ai.
@@ -19,8 +19,8 @@ Claude (Anthropic), model Claude Opus 5.5 (`claude-opus-5-5`), claude.ai.
 - README with setup/test steps ✔ · `.gitignore` excludes `.env`, keys, `__pycache__`, `.pytest_cache` ✔ (verified: `.env` shown as ignored)
 
 ## 4. Issues
-- **#1** Improve feedback for duration > 120 — owner Student A — labels bug, ux, validation
-- **#2** Regression test for 121 min — owner Student B — labels test, regression
+- **#1** Improve feedback for duration > 120 — owner Sailaukhan Yenglik — labels bug, ux, validation
+- **#2** Regression test for 121 min — owner Kenesov Miras — labels test, regression
 Full text and acceptance criteria: `docs/issues.md`.
 
 ## 5. Branch, commits, PR
@@ -61,7 +61,7 @@ Command: `python -m pytest -v` → baseline **8 passed**, after fix **10 passed*
 ## 9. Evidence matrix
 | Issue | Branch | Commit | PR | Reviewer | Test result | Merge status |
 |---|---|---|---|---|---|---|
-| #1, #2 | fix/duration-feedback | `<id>` | #___ | Student B | 10 passed | ______ |
+| #1, #2 | fix/duration-feedback | `<id>` | #___ | Kenesov Miras | 10 passed | ______ |
 
 Screenshots to attach: issue board/list, PR conversation with review, before/after terminal output, final `git log --oneline --graph`.
 _Only fill rows for steps actually completed._

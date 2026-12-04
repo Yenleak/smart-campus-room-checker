@@ -4,7 +4,7 @@
 > The comments below are an example of what substantive comments look like; the reviewer writes their own,
 > then pastes the real ones and the decision here. Do not submit this file unedited.
 
-**Reviewer:** ______  **Author:** ______  **PR #:** ___
+**Reviewer:** Kenesov Miras  **Author:** Sailaukhan Yenglik  **PR #:** ___
 
 | Area | Check | Result |
 |---|---|---|
